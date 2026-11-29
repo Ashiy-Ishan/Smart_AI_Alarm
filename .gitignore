@@ -78,3 +78,5 @@ node_modules/
 *.pyc
 
 *.py[cod]
+
+/fontend/alarm_frontend/android/build/
